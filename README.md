@@ -72,7 +72,7 @@ La API implementa validaciones, manejo centralizado de errores, y sigue las mejo
 ### Paso 1: Clonar el Repositorio
 
 ```bash
-git clone <url-del-repositorio>
+git clone <https://github.com/MateoPedroza/franquicias-api.git>
 cd franquicias-api
 ```
 
